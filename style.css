@@ -1,0 +1,96 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f4f6f8;
+      background-image: url("bg.jfif");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .todo-container {
+      background: #ffffff;
+      width: 100%;
+      max-width: 400px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .todo-container h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .input-box {
+      display: flex;
+      gap: 10px;
+    }
+
+    .input-box input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    .input-box button {
+      padding: 10px 14px;
+      border: none;
+      border-radius: 6px;
+      background: #4caf50;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .input-box button:hover {
+      background: #43a047;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 20px;
+    }
+
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px;
+      background: #f1f1f1;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    li.completed span {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    .actions button {
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 18px;
+      margin-left: 8px;
+    }
+
+    .actions button:hover {
+      transform: scale(1.2);
+    }
+
+    @media (max-width: 480px) {
+      .todo-container {
+        margin: 10px;
+      }
+    }
